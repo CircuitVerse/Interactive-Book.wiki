@@ -4,4 +4,4 @@ GitHub Pages uses the root of `gh-pages` branch as the source for serving the ge
 
 Interactive Book Deployment Workflow generates a fresh Jekyll build and force-pushes our `gh-pages` branch every time, when there is a commit on `master` branch.
 
-![Deployment Graph](https://user-images.githubusercontent.com/22657113/119259517-4d63e380-bbec-11eb-9256-9459ed6a4a80.jpg)
+![Deployment Graph](https://user-images.githubusercontent.com/22657113/119259624-b3506b00-bbec-11eb-8b0f-b6baebc62916.jpg)
